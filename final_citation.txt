@@ -1,0 +1,38 @@
+2021
+
+
+1.Alboaneen, D.; Alqarni, R.; Alqahtani, S.; Alrashidi, M.; Alhuda, R.; Alyahyan, E.; Alshammari, T. Predicting Colorectal Cancer Using Machine and Deep Learning Algorithms: Challenges and Opportunities. Big Data Cogn. Comput. 2023, 7, 74. https://doi.org/10.3390/bdcc7020074
+
+2.Tamang, L. D., & Kim, B. W. (2021). Deep Learning Approaches to Colorectal Cancer Diagnosis: A Review. Applied Sciences, 11(22), 10982. https://doi.org/10.3390/app112210982
+
+3.Kim K, Kim S, Han K, Bae H, Shin J, Lim JS. Diagnostic Performance of Deep Learning-Based Lesion Detection Algorithm in CT for Detecting Hepatic Metastasis from Colorectal Cancer. Korean J Radiol. 2021 Jun;22(6):912-921. doi: 10.3348/kjr.2020.0447. Epub 2021 Feb 25. PMID: 33686820; PMCID: PMC8154788.
+
+2022
+1.[7] A. Akilandeswari, D. S. Sangeetha, C. Joseph, K. Thaiyalnayaki, K. Baskaran, R. Jothi Ramalingam, et al., "Automatic Detection and Segmentation of Colorectal Cancer with Deep Residual Convolutional Neural Network," *Evidence-Based Complementary and Alternative Medicine*, vol. 2022, Art. no. 3415603, 8 pages, 2022, doi: 10.1155/2022/3415603.
+
+2023
+1.[8] R. Zhang, Z. Bai, R. Yu, W. Pang, L. Wang, L. Zhu, X. Zhang, H. Zhang, and W. Hu, "AG-CRC: Anatomy-Guided Colorectal Cancer Segmentation in CT with Imperfect Anatomical Knowledge," arXiv:2310.04677 [eess.IV], 2023, doi: 10.48550/arXiv.2310.04677.
+
+2024
+1.[1] L. Yao, S. Li, Q. Tao, Y. Mao, J. Dong, C. Lu, et al., "Deep learning for colorectal cancer detection in contrast-enhanced CT without bowel preparation: a retrospective, multicentre study," *eBioMedicine*, vol. 104, Art. no. 105183, 2024, doi: 10.1016/j.ebiom.2024.105183.
+
+2025
+
+1.[2] Y. Q. Huang, X. B. Chen, Y. F. Cui, F. Yang, S. X. Huang, Z. H. Li, et al., "Enhanced risk stratification for stage II colorectal cancer using deep learning-based CT classifier and pathological markers to optimize adjuvant therapy decision," *Annals of Oncology*, vol. 36, no. 10, pp. 1178–1189, 2025, doi: 10.1016/j.annonc.2025.05.537.
+
+2026
+1.[4] L. M. Florescu, C. V. Obleagă, M. Mămuleanu, I. A. Cîrlig, A. Florescu, M. A. Ene, et al., "Attention-Enhanced ResNet–U–Net for Automated Colorectal Tumor Segmentation in CT Scans," *Life*, vol. 16, no. 8, Art. no. 1309, 2026, doi: 10.3390/life16081309.
+
+2.[5] J. Li and L.-X. Wang, "A Mini-review on CNN-based Biomedical Image Processing: Modality, Applications, and Future Trends," *Current Healthcare Research*, vol. 1, no. 1, Art. no. e30507731432304, 2026, doi: 10.2174/0130507731432304260421212210.
+
+3.[6] C. Qiu, S. Miller, B. Subramanian, A. Ryu, H. Zhang, G. A. Fisher, et al., "A deep learning-based automated pipeline for colorectal cancer detection in contrast-enhanced CT images," *Computerized Medical Imaging and Graphics*, vol. 128, Art. no. 102717, 2026, doi: 10.1016/j.compmedimag.2026.102717.
+
+4.[2] M. A. Getu, T. Amare, K. Li, A. Mehmood, Y. F. Adem, P. Santos, and H. Yan, “Machine learning and deep learning models for predicting colorectal cancer metastases: A comprehensive review,” *European Journal of Radiology Open*, vol. 16, Art. no. 100747, 2026, doi: 10.1016/j.ejro.2026.100747.
+
+5.[3] M.-A. Abuzuhri, S. Najjar, M. Awad, R. Cruz-Correia, H. Falna, E. Aktas, B. M. Abu Al Rob, M. Oliveira, I. Mughnamin, S. Novo Esteves, Y. Awlad Mohammad, and P. Vieira-Marques, “Machine learning in colorectal cancer prediction and diagnosis: A systematic review of models' performance,” *International Journal of Medical Informatics*, vol. 206, Art. no. 106170, 2026, doi: 10.1016/j.ijmedinf.2025.106170.
+
+amrita
+
+1.[9] T. M. Namitha and V. K. R. S. Vinod Kumar, "Automated Approaches for Detecting and Classifying Colon Cancer: A Comprehensive Study," in *2025 2nd International Conference on Trends in Engineering Systems and Technologies (ICTEST)*, vol. 1, pp. 1–7, IEEE, 2025.
+
+2.[10] M. Ganesan, C. Sudhiksha, K. Abisheikh, and R. M. Shriraam Meyyappan, "Machine Learning and Deep Learning Models for Lung and Colon Cancer Classification Using CT Scan and Histopathological Images," in *2026 IEEE International Conference on Distributed Computing, VLSI, Electrical Circuits and Robotics (DISCOVER)*, pp. 406–411, IEEE, 2026, doi: 10.1109/DISCOVER70666.2026.11766590.
