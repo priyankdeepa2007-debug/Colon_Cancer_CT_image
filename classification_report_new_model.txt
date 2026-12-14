@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+  Non_Cancer       1.00      0.95      0.97       877
+      cancer       0.94      1.00      0.97       680
+
+    accuracy                           0.97      1557
+   macro avg       0.97      0.97      0.97      1557
+weighted avg       0.97      0.97      0.97      1557
