@@ -1,0 +1,4 @@
+grouping unit: 40 appearance clusters (pseudo-patients)
+images: 10733  groups: 40
+cancer images: 4520  non-cancer: 6213
+images per group: min 112 median 259 max 535
